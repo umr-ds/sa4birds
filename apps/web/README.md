@@ -92,7 +92,7 @@ error.
 4. Download the model into the project root:
    ```powershell
    cd ..\..
-   curl.exe -LO https://github.com/jab2026/sa4birds/releases/download/v1.0/sa4birds-LT-SSA-onnx.tar
+   curl.exe -LO https://github.com/umr-ds/sa4birds/releases/download/v1.0/sa4birds-LT-SSA-onnx.tar
    tar -xf sa4birds-LT-SSA-onnx.tar
    ```
    Write `curl.exe`, not `curl`: in Windows PowerShell, `curl` is a different
@@ -197,7 +197,7 @@ finds it with no flags:
 
 ```bash
 cd ../..
-curl -LO https://github.com/jab2026/sa4birds/releases/download/v1.0/sa4birds-LT-SSA-onnx.tar
+curl -LO https://github.com/umr-ds/sa4birds/releases/download/v1.0/sa4birds-LT-SSA-onnx.tar
 tar -xf sa4birds-LT-SSA-onnx.tar -C .     # -> ckpts/onnx/ssa_LT_seed1/
 ```
 

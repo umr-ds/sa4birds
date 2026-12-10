@@ -44,7 +44,7 @@ BirdSet task and is the wrong prior for arbitrary audio. No weights ship with
 this repository, so fetch it first (see [Checkpoints](README.md#checkpoints)):
 
 ```bash
-BASE=https://github.com/jab2026/sa4birds/releases/download/v1.0
+BASE=https://github.com/umr-ds/sa4birds/releases/download/v1.0
 curl -LO $BASE/sa4birds-LT-DSA.tar && tar -xf sa4birds-LT-DSA.tar -C .
 ```
 

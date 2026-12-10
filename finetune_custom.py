@@ -185,7 +185,7 @@ def resolve_checkpoint(arg):
         # No weights ship with the repository; point at the release instead.
         msg += ("\n\nThis is the default starting point, and checkpoints are not\n"
                 "part of the repository. Fetch the LT archive from the v1.0 release:\n"
-                "    BASE=https://github.com/jab2026/sa4birds/releases/download/v1.0\n"
+                "    BASE=https://github.com/umr-ds/sa4birds/releases/download/v1.0\n"
                 "    curl -LO $BASE/sa4birds-LT-DSA.tar\n"
                 "    tar -xf sa4birds-LT-DSA.tar -C .\n"
                 "run this from the project root, or pass --pretrained explicitly.")

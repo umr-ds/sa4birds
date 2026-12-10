@@ -118,7 +118,7 @@ default. The release has a ready-made one (LT with the SSA head, already at IR v
 which matters on a Pi for the reason in the gotchas below):
 
 ```bash
-curl -LO https://github.com/jab2026/sa4birds/releases/download/v1.0/sa4birds-LT-SSA-onnx.tar
+curl -LO https://github.com/umr-ds/sa4birds/releases/download/v1.0/sa4birds-LT-SSA-onnx.tar
 tar -xf sa4birds-LT-SSA-onnx.tar && mv ckpts/onnx/ssa_LT_seed1 model && rm -r ckpts sa4birds-LT-SSA-onnx.tar
 ```
 

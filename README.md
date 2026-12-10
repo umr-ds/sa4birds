@@ -2,7 +2,7 @@
 
 [![Python](https://img.shields.io/badge/-Python_3.12-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?logo=pytorch&logoColor=white)](https://pytorch.org/get-started/locally/)
-[![Checkpoints](https://img.shields.io/badge/Checkpoints-v1.0-orange)](https://github.com/jab2026/sa4birds/releases/tag/v1.0)
+[![Checkpoints](https://img.shields.io/badge/Checkpoints-v1.0-orange)](https://github.com/umr-ds/sa4birds/releases/tag/v1.0)
 [![BirdSet](https://img.shields.io/badge/Dataset-BirdSet-yellow?logo=huggingface)](https://huggingface.co/datasets/DBD-research-group/BirdSet)
 [![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-apps-lightgrey?logo=onnx)](#web--edge-applications)
 
@@ -168,7 +168,7 @@ one of them on a Raspberry Pi.
 After cloning the repository, navigate into the project directory:
 
 ```bash
-git clone https://github.com/jab2026/sa4birds.git
+git clone https://github.com/umr-ds/sa4birds.git
 cd sa4birds
 ```
 
@@ -211,7 +211,7 @@ BEANS — but are only needed for evaluation.
 ## Checkpoints
 
 Our checkpoints are published as assets on the
-**[v1.0 release](https://github.com/jab2026/sa4birds/releases/tag/v1.0)**:
+**[v1.0 release](https://github.com/umr-ds/sa4birds/releases/tag/v1.0)**:
 33 for BirdSet (8.4 GB), 30 for BEANS (6.4 GB), 54 for the ablations (9.9 GB)
 and a 0.54 GB ONNX export.
 
@@ -257,7 +257,7 @@ them, and the BEANS and ablation checkpoints where their notebooks look for
 them:
 
 ```bash
-BASE=https://github.com/jab2026/sa4birds/releases/download/v1.0
+BASE=https://github.com/umr-ds/sa4birds/releases/download/v1.0
 
 curl -LO $BASE/sa4birds-LT-DSA.tar             # one regime
 curl -LO $BASE/sa4birds-DT-HSN.tar             # one DT task
