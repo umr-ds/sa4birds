@@ -375,6 +375,23 @@ option list, the metrics, and the dataset/GPU requirements.
 **[RESULTS.md](RESULTS.md)** lists every number these commands and the
 notebooks reproduce.
 
+## Citation
+
+If you use SA4Birds in your research, please cite the paper:
+
+```bibtex
+@article{bellafkir2026sa4birds,
+  author  = {Bellafkir, Hicham and Vogelbacher, Markus and Freisleben, Bernd},
+  title   = {Automated Recognition of Bird Species in Environmental Soundscapes Using Spectrogram Attention},
+  journal = {Journal of Avian Biology},
+  year    = {2026},
+  note    = {in press}
+}
+```
+
+The code and all released checkpoints are also archived on Zenodo
+([doi:10.5281/zenodo.25046620](https://doi.org/10.5281/zenodo.25046620)).
+
 ## Licence
 
 Code and released model weights are licensed under the [Apache License 2.0](LICENCE).
