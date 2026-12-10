@@ -1,0 +1,21 @@
+SA4Birds - Automated Recognition of Bird Species in Environmental Soundscapes
+Using Spectrogram Attention
+Copyright 2026 Hicham Bellafkir, Markus Vogelbacher, Bernd Freisleben
+(Philipps-Universität Marburg)
+
+Licensed under the Apache License, Version 2.0 (see LICENCE).
+
+This distribution contains code adapted from third-party projects:
+
+* sa4birds/utils/metric.py (TopKAccuracy): adapted from the BirdSet
+  repository, https://github.com/DBD-research-group/BirdSet,
+  Copyright (c) 2024, DBD-research-group, BSD 3-Clause License.
+
+The eBird taxonomy file (apps/*/reference/ebird_taxonomy_v2022.csv) is
+provided by the Cornell Lab of Ornithology (https://ebird.org) and is
+redistributed for species-name lookup only; it is not covered by the
+Apache License.
+
+The released model weights were trained on recordings from Xeno-canto
+(https://xeno-canto.org) via the BirdSet benchmark and on iNaturalist
+recordings; those datasets retain their own licences.

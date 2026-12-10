@@ -4,6 +4,7 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?logo=pytorch&logoColor=white)](https://pytorch.org/get-started/locally/)
 [![Checkpoints](https://img.shields.io/badge/Checkpoints-v1.0-orange)](https://github.com/umr-ds/sa4birds/releases/tag/v1.0)
 [![BirdSet](https://img.shields.io/badge/Dataset-BirdSet-yellow?logo=huggingface)](https://huggingface.co/datasets/DBD-research-group/BirdSet)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue)](LICENCE)
 [![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-apps-lightgrey?logo=onnx)](#web--edge-applications)
 
 Official implementation of the paper *Automated Recognition of Bird Species in
@@ -82,7 +83,8 @@ sa4birds/
 ├── FINETUNING.md                           # Fine-tuning on your own data
 ├── VALIDATION.md                           # Reproducing the BirdSet/BEANS results
 ├── RESULTS.md                              # All results from the paper
-├── LICENCE
+├── LICENCE                                 # Apache License 2.0
+├── NOTICE                                  # Third-party attributions
 └── README.md                               # Project documentation
 ```
 
@@ -372,3 +374,9 @@ their mean. See **[VALIDATION.md](VALIDATION.md)** for the regimes, the full
 option list, the metrics, and the dataset/GPU requirements.
 **[RESULTS.md](RESULTS.md)** lists every number these commands and the
 notebooks reproduce.
+
+## Licence
+
+Code and released model weights are licensed under the [Apache License 2.0](LICENCE).
+Third-party attributions are listed in [NOTICE](NOTICE). The training data
+(BirdSet / Xeno-canto, iNaturalist) and the eBird taxonomy retain their own licences.
